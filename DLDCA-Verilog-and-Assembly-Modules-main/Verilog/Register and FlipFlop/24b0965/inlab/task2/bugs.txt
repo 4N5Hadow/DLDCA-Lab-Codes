@@ -1,0 +1,4 @@
+shiftReg1: shiftReg was made wire instead of register that cant store and be assigned values in always block
+shiftReg2: Instead of shifting left and adding the din at the right, it was shifting in right and adding din at the left, i.e., wrong concatenation
+shiftReg3: assign statement was being used to store value in register that is not possible, have to use the always block and blocking assignment used(although using blocking assignment should work fine as only one assignment is being done)
+shiftReg4: the concatenation statement was not written inside the else block hence even when reset was called, the din was getting plugged in
